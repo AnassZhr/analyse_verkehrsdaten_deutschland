@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f7fc6788e8eb31f4eb41d19f65dff58c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f7fc6788e8eb31f4eb41d19f65dff58c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f7fc6788e8eb31f4eb41d19f65dff58c = L.map(
+                "map_f7fc6788e8eb31f4eb41d19f65dff58c",
+                {
+                    center: [51.1657, 10.4515],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_90b82cf8dfbac947aa9abaf141e1b270 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_90b82cf8dfbac947aa9abaf141e1b270.addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+            var circle_marker_464e8b4d83e979dc48fdec2e63fdcd84 = L.circleMarker(
+                [48.142623, 11.536537],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_306a55177cce7aba0e02f8cc623f4fbd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b2d36139660893133cc5e0c4c083402 = $(`<div id="html_3b2d36139660893133cc5e0c4c083402" style="width: 100.0%; height: 100.0%;">München Donnersbergerbrücke<br>Avg Delay: 2.58 min<br>Stops: 8725</div>`)[0];
+                popup_306a55177cce7aba0e02f8cc623f4fbd.setContent(html_3b2d36139660893133cc5e0c4c083402);
+            
+        
+
+        circle_marker_464e8b4d83e979dc48fdec2e63fdcd84.bindPopup(popup_306a55177cce7aba0e02f8cc623f4fbd)
+        ;
+
+        
+    
+    
+            var circle_marker_9a1fa7a15be281c9732afc61bcfa89aa = L.circleMarker(
+                [52.500737, 13.283966],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_82f968f07cca18516a308e1069bd66a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c4eccbb120df0140aab03fd8d9d2ed4 = $(`<div id="html_9c4eccbb120df0140aab03fd8d9d2ed4" style="width: 100.0%; height: 100.0%;">Berlin-Westkreuz<br>Avg Delay: 0.33 min<br>Stops: 8220</div>`)[0];
+                popup_82f968f07cca18516a308e1069bd66a2.setContent(html_9c4eccbb120df0140aab03fd8d9d2ed4);
+            
+        
+
+        circle_marker_9a1fa7a15be281c9732afc61bcfa89aa.bindPopup(popup_82f968f07cca18516a308e1069bd66a2)
+        ;
+
+        
+    
+    
+            var circle_marker_2295b223a5374a81ebe83d17b86dada5 = L.circleMarker(
+                [48.12744, 11.604971],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_1cdafde858fd8b0493bb410ae89414e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbc5a3b591b4d133d572a779124ade92 = $(`<div id="html_fbc5a3b591b4d133d572a779124ade92" style="width: 100.0%; height: 100.0%;">München Ost<br>Avg Delay: 2.89 min<br>Stops: 7808</div>`)[0];
+                popup_1cdafde858fd8b0493bb410ae89414e8.setContent(html_fbc5a3b591b4d133d572a779124ade92);
+            
+        
+
+        circle_marker_2295b223a5374a81ebe83d17b86dada5.bindPopup(popup_1cdafde858fd8b0493bb410ae89414e8)
+        ;
+
+        
+    
+    
+            var circle_marker_eb7e339b4e282e4981a34005a1a9474c = L.circleMarker(
+                [48.139452, 11.565619],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_212a6a62ccc5a91dc554750b616dbb02 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_549e918cad88ccf8c743013f28ade35c = $(`<div id="html_549e918cad88ccf8c743013f28ade35c" style="width: 100.0%; height: 100.0%;">München Karlsplatz<br>Avg Delay: 3.01 min<br>Stops: 7586</div>`)[0];
+                popup_212a6a62ccc5a91dc554750b616dbb02.setContent(html_549e918cad88ccf8c743013f28ade35c);
+            
+        
+
+        circle_marker_eb7e339b4e282e4981a34005a1a9474c.bindPopup(popup_212a6a62ccc5a91dc554750b616dbb02)
+        ;
+
+        
+    
+    
+            var circle_marker_c785b12d7b6d308eb3ceee8f9db7c3f2 = L.circleMarker(
+                [48.134202, 11.583234],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_f207681e423156edc39aba785a052571 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d8371d7439ced51210cc3620d2d3bfb = $(`<div id="html_0d8371d7439ced51210cc3620d2d3bfb" style="width: 100.0%; height: 100.0%;">München Isartor<br>Avg Delay: 3.08 min<br>Stops: 7382</div>`)[0];
+                popup_f207681e423156edc39aba785a052571.setContent(html_0d8371d7439ced51210cc3620d2d3bfb);
+            
+        
+
+        circle_marker_c785b12d7b6d308eb3ceee8f9db7c3f2.bindPopup(popup_f207681e423156edc39aba785a052571)
+        ;
+
+        
+    
+    
+            var circle_marker_ce055653f747a3f59154e71b2ac3adc2 = L.circleMarker(
+                [48.137048, 11.575386],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_9d0ca88dd64d0380bff2f06638683073 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e2158ea3d2cfe847d8328ba6201d8af = $(`<div id="html_0e2158ea3d2cfe847d8328ba6201d8af" style="width: 100.0%; height: 100.0%;">München Marienplatz<br>Avg Delay: 3.08 min<br>Stops: 7378</div>`)[0];
+                popup_9d0ca88dd64d0380bff2f06638683073.setContent(html_0e2158ea3d2cfe847d8328ba6201d8af);
+            
+        
+
+        circle_marker_ce055653f747a3f59154e71b2ac3adc2.bindPopup(popup_9d0ca88dd64d0380bff2f06638683073)
+        ;
+
+        
+    
+    
+            var circle_marker_88754532e720c3723acc7a2dc138a9e5 = L.circleMarker(
+                [48.141969, 11.548572],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_a694e581ec5e07990bbdf4facfb8f565 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_095b7455bb2e4cf380aed41b44be9089 = $(`<div id="html_095b7455bb2e4cf380aed41b44be9089" style="width: 100.0%; height: 100.0%;">München-Hackerbrücke<br>Avg Delay: 3.24 min<br>Stops: 7366</div>`)[0];
+                popup_a694e581ec5e07990bbdf4facfb8f565.setContent(html_095b7455bb2e4cf380aed41b44be9089);
+            
+        
+
+        circle_marker_88754532e720c3723acc7a2dc138a9e5.bindPopup(popup_a694e581ec5e07990bbdf4facfb8f565)
+        ;
+
+        
+    
+    
+            var circle_marker_f332554cb12e00223d1830f14f810c4c = L.circleMarker(
+                [48.129168, 11.593049],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_978b5a556f99ce6e722e9024ca7832f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c26628c1334d92708bebd56c11d7046a = $(`<div id="html_c26628c1334d92708bebd56c11d7046a" style="width: 100.0%; height: 100.0%;">München Rosenheimer Platz<br>Avg Delay: 3.06 min<br>Stops: 7323</div>`)[0];
+                popup_978b5a556f99ce6e722e9024ca7832f1.setContent(html_c26628c1334d92708bebd56c11d7046a);
+            
+        
+
+        circle_marker_f332554cb12e00223d1830f14f810c4c.bindPopup(popup_978b5a556f99ce6e722e9024ca7832f1)
+        ;
+
+        
+    
+    
+            var circle_marker_add9d5e2d5965494cfa4b2c62659fd81 = L.circleMarker(
+                [52.505976, 13.451646],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_e4260d0e591bba6ea020bab3c74cf04b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ab3806ccee6eb85e406b91b7fd7904f = $(`<div id="html_3ab3806ccee6eb85e406b91b7fd7904f" style="width: 100.0%; height: 100.0%;">Warschauer Straße<br>Avg Delay: 0.39 min<br>Stops: 7123</div>`)[0];
+                popup_e4260d0e591bba6ea020bab3c74cf04b.setContent(html_3ab3806ccee6eb85e406b91b7fd7904f);
+            
+        
+
+        circle_marker_add9d5e2d5965494cfa4b2c62659fd81.bindPopup(popup_e4260d0e591bba6ea020bab3c74cf04b)
+        ;
+
+        
+    
+    
+            var circle_marker_e0b947a2516987e3ac04512615603b88 = L.circleMarker(
+                [50.940874, 6.975001],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_d2118b327a904c3ae979c7015f369339 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e3b3c390dff329d2a0ac5b4269cec11 = $(`<div id="html_3e3b3c390dff329d2a0ac5b4269cec11" style="width: 100.0%; height: 100.0%;">Köln Messe/Deutz<br>Avg Delay: 1.94 min<br>Stops: 6808</div>`)[0];
+                popup_d2118b327a904c3ae979c7015f369339.setContent(html_3e3b3c390dff329d2a0ac5b4269cec11);
+            
+        
+
+        circle_marker_e0b947a2516987e3ac04512615603b88.bindPopup(popup_d2118b327a904c3ae979c7015f369339)
+        ;
+
+        
+    
+    
+            var circle_marker_46daf00fba5fbbc8aa77644e6de42c9b = L.circleMarker(
+                [50.94303, 6.958729],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_ce6024fdfe7af9f391c03b352f8ba28b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29eaf85da57e501d0242e6faa2e84c87 = $(`<div id="html_29eaf85da57e501d0242e6faa2e84c87" style="width: 100.0%; height: 100.0%;">Köln Hbf<br>Avg Delay: 1.87 min<br>Stops: 6683</div>`)[0];
+                popup_ce6024fdfe7af9f391c03b352f8ba28b.setContent(html_29eaf85da57e501d0242e6faa2e84c87);
+            
+        
+
+        circle_marker_46daf00fba5fbbc8aa77644e6de42c9b.bindPopup(popup_ce6024fdfe7af9f391c03b352f8ba28b)
+        ;
+
+        
+    
+    
+            var circle_marker_01591586d164481b3f620994a0995556 = L.circleMarker(
+                [48.144371, 11.503669],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_c9eb3384822d3826d5d130e42cd815d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d94f5a494e1cc5cb2f0f636103014aa = $(`<div id="html_9d94f5a494e1cc5cb2f0f636103014aa" style="width: 100.0%; height: 100.0%;">München-Laim Pbf<br>Avg Delay: 3.10 min<br>Stops: 6671</div>`)[0];
+                popup_c9eb3384822d3826d5d130e42cd815d7.setContent(html_9d94f5a494e1cc5cb2f0f636103014aa);
+            
+        
+
+        circle_marker_01591586d164481b3f620994a0995556.bindPopup(popup_c9eb3384822d3826d5d130e42cd815d7)
+        ;
+
+        
+    
+    
+            var circle_marker_cd66e81a972a00b6594baaa66b4b3fe9 = L.circleMarker(
+                [48.14354, 11.519245],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_87084b48410e9baeb046ba58511169fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3535366a23553ea2c422db8682be2215 = $(`<div id="html_3535366a23553ea2c422db8682be2215" style="width: 100.0%; height: 100.0%;">München-Hirschgarten<br>Avg Delay: 3.05 min<br>Stops: 6551</div>`)[0];
+                popup_87084b48410e9baeb046ba58511169fb.setContent(html_3535366a23553ea2c422db8682be2215);
+            
+        
+
+        circle_marker_cd66e81a972a00b6594baaa66b4b3fe9.bindPopup(popup_87084b48410e9baeb046ba58511169fb)
+        ;
+
+        
+    
+    
+            var circle_marker_bec8e87cb988e3286e2483b04d94cbfd = L.circleMarker(
+                [52.554491, 13.397943],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_671cc6f95e82feb25a53efd64a07eff2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7d42b8609d20e6e02afc9274ef3c68f = $(`<div id="html_f7d42b8609d20e6e02afc9274ef3c68f" style="width: 100.0%; height: 100.0%;">Bornholmer Straße<br>Avg Delay: 0.24 min<br>Stops: 6192</div>`)[0];
+                popup_671cc6f95e82feb25a53efd64a07eff2.setContent(html_f7d42b8609d20e6e02afc9274ef3c68f);
+            
+        
+
+        circle_marker_bec8e87cb988e3286e2483b04d94cbfd.bindPopup(popup_671cc6f95e82feb25a53efd64a07eff2)
+        ;
+
+        
+    
+    
+            var circle_marker_a068fc2e000c787128ee8db335b93218 = L.circleMarker(
+                [48.149852, 11.461872],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_76339eb13e54e682f3ff829b081755d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0683994ab7f4b40468d35c016a6cd04 = $(`<div id="html_f0683994ab7f4b40468d35c016a6cd04" style="width: 100.0%; height: 100.0%;">München-Pasing<br>Avg Delay: 2.48 min<br>Stops: 6112</div>`)[0];
+                popup_76339eb13e54e682f3ff829b081755d7.setContent(html_f0683994ab7f4b40468d35c016a6cd04);
+            
+        
+
+        circle_marker_a068fc2e000c787128ee8db335b93218.bindPopup(popup_76339eb13e54e682f3ff829b081755d7)
+        ;
+
+        
+    
+    
+            var circle_marker_aea223784f7153c7a456c4fbe65c0fee = L.circleMarker(
+                [52.479377, 13.352068],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_76be5f56a00b1d28d1d2a12604f7f605 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e809b3d85dc56a5eab7d85824cdd071 = $(`<div id="html_4e809b3d85dc56a5eab7d85824cdd071" style="width: 100.0%; height: 100.0%;">Schöneberg<br>Avg Delay: 0.22 min<br>Stops: 5830</div>`)[0];
+                popup_76be5f56a00b1d28d1d2a12604f7f605.setContent(html_4e809b3d85dc56a5eab7d85824cdd071);
+            
+        
+
+        circle_marker_aea223784f7153c7a456c4fbe65c0fee.bindPopup(popup_76be5f56a00b1d28d1d2a12604f7f605)
+        ;
+
+        
+    
+    
+            var circle_marker_7c176173220557a4cd6d86c82ee7e43a = L.circleMarker(
+                [50.113926, 8.678947],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_c6d396a2062cc4632e67f4460a31be2a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_455e26dc71a48585e56d406af7a6ca1b = $(`<div id="html_455e26dc71a48585e56d406af7a6ca1b" style="width: 100.0%; height: 100.0%;">Frankfurt (Main) Hauptwache<br>Avg Delay: 0.82 min<br>Stops: 5700</div>`)[0];
+                popup_c6d396a2062cc4632e67f4460a31be2a.setContent(html_455e26dc71a48585e56d406af7a6ca1b);
+            
+        
+
+        circle_marker_7c176173220557a4cd6d86c82ee7e43a.bindPopup(popup_c6d396a2062cc4632e67f4460a31be2a)
+        ;
+
+        
+    
+    
+            var circle_marker_d14e0421556d703366517b353c7bee29 = L.circleMarker(
+                [50.113565, 8.668864],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_a03b494cdd87f9fb369c6550c4f487ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_febe86b1cdeb4cf8b80ace9ed372bfa4 = $(`<div id="html_febe86b1cdeb4cf8b80ace9ed372bfa4" style="width: 100.0%; height: 100.0%;">Frankfurt (Main) Taunusanlage<br>Avg Delay: 0.87 min<br>Stops: 5676</div>`)[0];
+                popup_a03b494cdd87f9fb369c6550c4f487ff.setContent(html_febe86b1cdeb4cf8b80ace9ed372bfa4);
+            
+        
+
+        circle_marker_d14e0421556d703366517b353c7bee29.bindPopup(popup_a03b494cdd87f9fb369c6550c4f487ff)
+        ;
+
+        
+    
+    
+            var circle_marker_5df23d38d8a620c69664eae0492338f5 = L.circleMarker(
+                [50.112562, 8.696987],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_8b97a260bc2978b619f93910e5dc94cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ea23cb445b3f0041f161211c30bdeb8 = $(`<div id="html_2ea23cb445b3f0041f161211c30bdeb8" style="width: 100.0%; height: 100.0%;">Frankfurt (Main) Ostendstraße<br>Avg Delay: 0.84 min<br>Stops: 5674</div>`)[0];
+                popup_8b97a260bc2978b619f93910e5dc94cd.setContent(html_2ea23cb445b3f0041f161211c30bdeb8);
+            
+        
+
+        circle_marker_5df23d38d8a620c69664eae0492338f5.bindPopup(popup_8b97a260bc2978b619f93910e5dc94cd)
+        ;
+
+        
+    
+    
+            var circle_marker_4138836b12dcef4d3fae4507f50a26cd = L.circleMarker(
+                [50.114623, 8.687098],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f7fc6788e8eb31f4eb41d19f65dff58c);
+        
+    
+        var popup_ec7b6b655d0ac3ab35e0a5ba7fcb5a7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ed8cfa0c2999744ba7a6eef46598e9f = $(`<div id="html_3ed8cfa0c2999744ba7a6eef46598e9f" style="width: 100.0%; height: 100.0%;">Frankfurt (Main) Konstablerwache<br>Avg Delay: 0.78 min<br>Stops: 5668</div>`)[0];
+                popup_ec7b6b655d0ac3ab35e0a5ba7fcb5a7c.setContent(html_3ed8cfa0c2999744ba7a6eef46598e9f);
+            
+        
+
+        circle_marker_4138836b12dcef4d3fae4507f50a26cd.bindPopup(popup_ec7b6b655d0ac3ab35e0a5ba7fcb5a7c)
+        ;
+
+        
+    
+</script>
+</html>
