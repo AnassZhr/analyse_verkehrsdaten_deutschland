@@ -42,7 +42,7 @@ The work is divided into three main parts:
 
 
 
-3\. (In progress) 03\_prediction\_model.ipynb  
+3\. 03\_prediction\_model.ipynb  
 
 &nbsp;  - Builds a simple model to predict if a train will be delayed by more than 5 minutes.  
 
